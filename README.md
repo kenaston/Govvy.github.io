@@ -60,12 +60,9 @@ npm run lint     # lint
 ## Tip / support QR
 
 A small "Support Govvy" tip QR appears in the site footer and on the About page
-(see `src/components/TipJar.tsx`). The repo ships with a placeholder image at
-`public/tip-qr.svg`. To use your own QR code:
-
-1. Drop your QR image into `public/` (e.g. `public/tip-qr.png`).
-2. Point `TIP_QR_SRC` in `src/components/TipJar.tsx` at it, or simply overwrite
-   `public/tip-qr.svg` with your own file.
+(see `src/components/TipJar.tsx`). The QR image lives at `public/qr-code.png`. To
+use a different QR code, either overwrite that file or update `TIP_QR_SRC` in
+`src/components/TipJar.tsx` to point at your own image in `public/`.
 
 ## Disclaimer
 

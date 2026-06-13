@@ -1,10 +1,10 @@
 import { Icon } from "./Icon";
 
 /**
- * Path to the tip QR image. To use your own QR, drop the image into the
- * `public/` folder and point this at it (e.g. "/tip-qr.png").
+ * Path to the tip QR image. To use a different QR, drop the image into the
+ * `public/` folder and point this at it.
  */
-export const TIP_QR_SRC = "/tip-qr.svg";
+export const TIP_QR_SRC = "/qr-code.png";
 
 interface TipJarProps {
   variant?: "card" | "compact";
