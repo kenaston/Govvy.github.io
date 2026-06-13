@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Icon, type IconName } from "../components/Icon";
+import { TipJar } from "../components/TipJar";
 
 const steps: { icon: IconName; title: string; body: string }[] = [
   {
@@ -103,6 +104,18 @@ export function About() {
             </p>
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-4 pb-8">
+        <h2 className="font-display text-2xl font-semibold text-ocean-900">
+          Support the project
+        </h2>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ocean-800/75">
+          Govvy is built and maintained independently, with no ads or sponsors.
+          If it helped you find something useful, you can chip in to help keep it
+          online.
+        </p>
+        <TipJar variant="card" className="mt-6" />
       </section>
 
       <section className="mx-auto max-w-5xl px-4 pb-20">

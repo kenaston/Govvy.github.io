@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Icon } from "./Icon";
+import { TipJar } from "./TipJar";
 
 export function Footer() {
   return (
@@ -20,6 +21,7 @@ export function Footer() {
               services available to Florida taxpayers — organized so you can find
               what helps you, faster.
             </p>
+            <TipJar variant="compact" className="mt-6" />
           </div>
 
           <div>
