@@ -31,7 +31,8 @@ type IconName =
   | "menu"
   | "filter"
   | "sparkle"
-  | "shield";
+  | "shield"
+  | "heart";
 
 const paths: Record<IconName, ReactNode> = {
   savings: (
@@ -180,6 +181,9 @@ const paths: Record<IconName, ReactNode> = {
   ),
   shield: (
     <path d="M12 3l7 3v5c0 5-3.2 8.5-7 10-3.8-1.5-7-5-7-10V6l7-3Z" />
+  ),
+  heart: (
+    <path d="M12 20s-7-4.4-9.2-9C1.4 8 3 4.8 6.2 4.8c2 0 3.2 1.2 3.8 2.4.6-1.2 1.8-2.4 3.8-2.4C21 4.8 22.6 8 21.2 11 19 15.6 12 20 12 20Z" />
   ),
 };
 
